@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Editable Heading</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <h1>WELCOME</h1>
+
+  <% if (tasks && tasks.length > 0) { %>
+    <% tasks.forEach((task, index) => { %>
+      <div class="task">
+        <div class="add-numbers">
+          <h3 class="task-num">TASK <%= index + 1 %></h3>
+          <input type="checkbox" class="big-checkbox" <%= task.done ? 'checked' : '' %> />
+        </div>
+        <button class="delete-btn" data-id="<%= index %>">Delete</button>
+        <p class="task-heading" contenteditable="true"><%= task.heading || "Heading" %></p>
+        <p class="task-desc" contenteditable="true"><%= task.description || "Description" %></p>
+      </div>
+    <% }) %>
+  <% } else { %>
+    <!-- Show one editable task if no tasks yet -->
+    <div class="task">
+      <div class="add-numbers">
+        <h3 class="task-num">TASK 1</h3>
+        <input type="checkbox" class="big-checkbox" />
+      </div>
+      <button class="delete-btn">Delete</button>
+      <p class="task-heading" contenteditable="true">Heading</p>
+      <p class="task-desc" contenteditable="true">Description</p>
+    </div>
+  <% } %>
+
+  <button class="new">New</button>
+
+  <script src="/script.js"></script>
+</body>
+</html>

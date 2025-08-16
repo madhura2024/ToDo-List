@@ -1,0 +1,116 @@
+body {
+  margin: 0;
+  background: url('bck.png') no-repeat center center / cover;
+  background-attachment: fixed;
+  font-family: 'Quicksand', 'Poppins', sans-serif;
+  color: #000; /* ✅ Black font */
+}
+
+/* Main Title */
+h1 {
+  margin: 20px;
+  text-align: center;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 700;
+  font-size: 2rem;
+  color: #000; /* ✅ Black font */
+}
+
+/* Task Card */
+.task {
+  background: rgba(255, 255, 255, 0.85);
+  border-radius: 15px;
+  margin: 20px;
+  padding: 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.task:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.2);
+}
+
+/* Task heading + description */
+.task-heading,
+.task-desc {
+  width: 95%;
+  margin: 10px auto;
+  border-radius: 10px;
+  padding: 10px 12px;
+  min-height: 28px;
+  background: #fff;
+  cursor: pointer;
+  box-sizing: border-box;
+  font-size: 1rem;
+  border: 1px solid #ddd;
+}
+
+.task-heading:focus,
+.task-desc:focus {
+  outline: none;
+  border-color: #ffb6c1; /* soft pink */
+  background: #fff;
+}
+
+/* Task numbers & checkbox */
+.add-numbers {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-left: 10px;
+}
+
+.task-num {
+  font-weight: bold;
+  font-size: 1.1rem;
+  color: #ff69b4; /* cutesy pink */
+}
+
+.big-checkbox {
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+  accent-color: #ff69b4; /* pink checkbox */
+}
+
+/* Delete Button */
+.delete-btn {
+  display: inline-block;
+  margin: 10px 15px 0 auto;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  background: #ff7675;
+  color: #fff;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.delete-btn:hover {
+  background: #e55050;
+}
+
+/* Floating Add Button */
+.new {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  border: none;
+  background: #ffb6c1; /* soft pink */
+  color: #000; /* ✅ black font */
+  font-size: 1.6rem;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.new:hover {
+  transform: scale(1.1);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.3);
+}
